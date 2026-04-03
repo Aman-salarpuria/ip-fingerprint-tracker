@@ -1,0 +1,21 @@
+{
+  "name": "ip-fingerprint-tracker",
+  "version": "1.0.0",
+  "description": "Serverless website that tracks user IP and device fingerprint",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step needed for static site'",
+    "deploy": "echo 'Deploy to your preferred static hosting'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.4",
+    "@fingerprintjs/fingerprintjs": "^4.2.1"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "keywords": ["fingerprint", "ip-tracking", "supabase", "serverless"],
+  "author": "",
+  "license": "MIT"
+}
